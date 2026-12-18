@@ -1,0 +1,20 @@
+Nombre de lignes par entité :
+  Country          109
+  City             600
+  Address          603
+  Customer         599
+  Store              2
+  Staff              2
+  Rental         16044
+  Payment        16044
+  Language           6
+  Category          16
+  Actor            200
+  Film            1001
+  FilmActor       5464
+  FilmCategory    1001
+  FilmText        1001
+  Inventory       4581
+Film inséré en I-2 : TERANGA EXPRESS (2026), langue = English, langue originale = French
+Boutique 1 : 47 MySakila Drive, Lethbridge (Canada), gérant = Mike Hillyer
+Boutique 2 : 28 MySQL Boulevard, Woodridge (Australia), gérant = Jon Stephens
